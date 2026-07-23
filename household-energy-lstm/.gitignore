@@ -1,0 +1,29 @@
+# Dataset
+household_power_consumption.txt
+*.zip
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model files and generated outputs
+*.keras
+*.h5
+models/
+outputs/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
